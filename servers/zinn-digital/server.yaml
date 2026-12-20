@@ -1,0 +1,24 @@
+name: zinn-digital
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - devops
+    - hosting
+    - wordpress
+    - dns
+    - seo
+    - remote
+about:
+  title: Zinn Digital
+  description: Manage Zinn Digital hosting from your AI assistant - sites and their health, logs, backups, WordPress updates, domains, DNS, SEO and AI visibility
+  icon: https://www.google.com/s2/favicons?domain=zinndigital.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.zinndigital.com/v1/mcp
+oauth:
+  - provider: zinn-digital
+    secret: zinn-digital.personal_access_token
+    env: ZINN_DIGITAL_PERSONAL_ACCESS_TOKEN
