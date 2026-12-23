@@ -1,0 +1,22 @@
+name: zinn-digital
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - hosting
+    - deployment
+    - devops
+    - remote
+about:
+  title: Zinn Digital
+  description: Deploy apps and manage hosting, sites, domains, DNS, SEO and AI visibility on Zinn Digital from your AI assistant.
+  icon: https://www.google.com/s2/favicons?domain=zinndigital.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.zinndigital.com/v1/mcp
+oauth:
+  - provider: zinn-digital
+    secret: zinn-digital.personal_access_token
+    env: ZINN_DIGITAL_PERSONAL_ACCESS_TOKEN
